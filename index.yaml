@@ -3,9 +3,9 @@ entries:
   cert-manager-issuer:
   - apiVersion: v2
     appVersion: 1.0.1
-    created: "2026-11-02T09:16:05.70342538Z"
+    created: "2026-12-11T15:26:02.272020835Z"
     description: A Helm chart for creating cluster issuers
-    digest: 699a5e6abe7324083e375c2ccd11c04498e3c3c1e0eab9dab00681b132ca7bef
+    digest: 04913c12226f8e5a999c1050b374d80c03b894a9a04c0b1567c7db426d72a448
     name: cert-manager-issuer
     type: application
     urls:
@@ -14,10 +14,10 @@ entries:
   cyberchef:
   - apiVersion: v1
     appVersion: v9.24.7
-    created: "2026-11-02T09:16:05.703817524Z"
+    created: "2026-12-11T15:26:02.27251916Z"
     description: A Helm chart for cyberchef - the Cyber Swiss Army Knife web app for
       encryption, encoding, compression and data analysis.
-    digest: 8e9881133fb366be4aac3597c6bfe25c277c40788eef7696537341ac8095a7eb
+    digest: 47bc3b31e466e7a9bc971449111d4bc09b15540deb973f008e8ccf060f505966
     home: https://github.com/gchq/CyberChef/
     maintainers:
     - email: support@devops.works
@@ -79,9 +79,9 @@ entries:
   devopsworks-website:
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-02T09:16:05.704254934Z"
+    created: "2026-12-11T15:26:02.272923411Z"
     description: DevOps.Works website helm chart
-    digest: 6ffb5bfc9345af7027a3287f5626b7afb9e67bae4554d9545057bfd9deae778f
+    digest: 5f732420fa535023a767e6675638abe8afbe904012c457a930af7bd97df6177e
     name: devopsworks-website
     type: application
     urls:
@@ -120,10 +120,10 @@ entries:
   echoip:
   - apiVersion: v1
     appVersion: v0.0.0
-    created: "2026-11-02T09:16:05.704636409Z"
+    created: "2026-12-11T15:26:02.273267009Z"
     description: A Helm chart for echoip - a simple service for looking up your IP
       address
-    digest: a1f074eb74ce087b8f5116f25eea3337b83a9fa1483bdfa593a6feb84d99e55d
+    digest: 5b9306f485456f77604bbcdc4f982704a4bfe1a673eb41072d3a7e16f0e8ea5b
     home: https://github.com/mpolden/echoip/
     maintainers:
     - email: support@devops.works
@@ -201,9 +201,9 @@ entries:
   keycloak:
   - apiVersion: v2
     appVersion: 26.6.1
-    created: "2026-11-02T09:16:05.705867986Z"
+    created: "2026-12-11T15:26:02.274347134Z"
     description: Keycloak Helm chart for Kubernetes
-    digest: 98678568fd3f0a17e0d47cbb576127f25f4cf8815690506e1af44fb7ed068065
+    digest: 121eaecf50d8ebe0248007e7242ed5ce5a67e9db9bf3650436d41fe3a99f6256
     name: keycloak
     type: application
     urls:
@@ -262,9 +262,9 @@ entries:
   phpsecscan:
   - apiVersion: v2
     appVersion: 0.0.9
-    created: "2026-11-02T09:16:05.717388675Z"
+    created: "2026-12-11T15:26:02.274708675Z"
     description: A Helm chart to deploy phpsecscan in Kubernetes
-    digest: c7efd7fecebd8090875457d1720a06ca99bf419d864ab6a0c8f317d17f8c8b7c
+    digest: 5421662916f1e25fe134879110a2690496753324b2c73a1353e53764795cf049
     home: https://github.com/devops-works/phpsecscan
     maintainers:
     - email: support@devops.works
@@ -312,12 +312,12 @@ entries:
   rabbitmq-cluster-operator:
   - apiVersion: v2
     appVersion: v2.23.2
-    created: "2026-11-02T09:16:05.719701658Z"
+    created: "2026-12-11T15:26:02.276097293Z"
     description: Helm chart for the RabbitMQ Cluster Operator. Wraps the official
       upstream manifests from https://github.com/rabbitmq/cluster-operator. Requires
       cert-manager (admission webhook certificates) and RabbitMQ 4.2.4 or later (HTTP
       startup probe) since v2.22.0.
-    digest: b0c8f4463889bb1b89a5c6948c54583c1d4e4b7a9068a378aef1f3a35e50b6ea
+    digest: 99bc16d1fa1061a5a62a127707c93b534c96ed78115a8725d153901c89adc2be
     home: https://github.com/rabbitmq/cluster-operator
     maintainers:
     - email: support@devops.works
@@ -366,9 +366,9 @@ entries:
   scan-exporter:
   - apiVersion: v2
     appVersion: v2.3.0
-    created: "2026-11-02T09:16:05.720799045Z"
+    created: "2026-12-11T15:26:02.276862103Z"
     description: A Helm chart to deploy scan-exporter in Kubernetes
-    digest: 75618857c08e7c7c2e81aa3b1f0e022fcc952ff8de1a349d09b2bd9750639029
+    digest: 00f6c60f3115429089aad40d7fc17b3b2625ed8f7dcd784d730114fa1897b649
     home: https://github.com/devops-works/scan-exporter
     maintainers:
     - email: support@devops.works
@@ -656,6 +656,16 @@ entries:
   thanos:
   - apiVersion: v2
     appVersion: 0.42.4
+    created: "2026-12-11T15:26:02.282933461Z"
+    description: Thanos Helm chart for long-term Prometheus metrics storage
+    digest: 0cc2cd26e084b83b19a0e9f170fce8ba388ce78a8c3c8b0d086b60fb403b006d
+    name: thanos
+    type: application
+    urls:
+    - https://devops-works.github.io/helm-charts/packages/thanos-1.0.4.tgz
+    version: 1.0.4
+  - apiVersion: v2
+    appVersion: 0.42.4
     created: "2026-11-02T09:16:05.721675427Z"
     description: Thanos Helm chart for long-term Prometheus metrics storage
     digest: d04aa54d2a00d81d3fdf073d4170be7ae893c87b086ef9b36475dbc8d591a521
@@ -697,9 +707,9 @@ entries:
   uptimerobot:
   - apiVersion: v2
     appVersion: 0.4.4
-    created: "2026-11-02T09:16:05.721991519Z"
+    created: "2026-12-11T15:26:02.28349758Z"
     description: A Helm chart to deploy Uptime Robot exporter for Kubernetes
-    digest: 0c9e763ec2f567e3e9380ba7c7e67a98e720f75e9d811384cee59ff04d893df6
+    digest: e18eb6b8c70ac6b6ddc29aff874bc794ced9dc7a19a692e5000fc6bdbbf7b217
     name: uptimerobot
     type: application
     urls:
@@ -745,4 +755,4 @@ entries:
     urls:
     - https://devops-works.github.io/helm-charts/packages/uptimerobot-0.0.1.tgz
     version: 0.0.1
-generated: "2026-11-02T09:16:05.699813722Z"
+generated: "2026-12-11T15:26:02.267615125Z"
